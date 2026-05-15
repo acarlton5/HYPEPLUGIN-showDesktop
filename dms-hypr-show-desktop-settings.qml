@@ -62,7 +62,7 @@ PluginSettings {
         id: toggleOverviewButtonSetting
         settingKey: "toggleOverviewButton"
         label: "Toggle Overview"
-        description: "Run dms ipc call hypr toggleOverview"
+        description: "Run hype ipc call hypr toggleOverview"
         options: [
             { label: "Left Click", value: "left" },
             { label: "Middle Click", value: "middle" },

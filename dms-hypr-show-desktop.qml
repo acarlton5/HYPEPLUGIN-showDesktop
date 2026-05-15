@@ -26,7 +26,7 @@ PluginComponent {
     }
 
     function toggleOverview() {
-        Quickshell.execDetached(["dms", "ipc", "call", "hypr", "toggleOverview"])
+        Quickshell.execDetached(["hype", "ipc", "call", "hypr", "toggleOverview"])
     }
 
     function handleMouseButton(button) {
